@@ -18,7 +18,7 @@ reponame="ntfy"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/binwiederhier/ntfy
-NTFY_VERSION=v2.37.2
+NTFY_VERSION=v2.38.4
 # Create a new empty container image
 container=$(buildah from scratch)
 
