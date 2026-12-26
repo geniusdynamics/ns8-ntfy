@@ -16,7 +16,7 @@ repobase="${REPOBASE:-ghcr.io/geniusdynamics}"
 reponame="ntfy"
 # Node.js 25+ no longer ships Corepack, install it from npm
 # renovate: datasource=npm packageName=corepack
-corepack_version=0.36.0
+corepack_version=0.37.0
 # renovate: datasource=docker packageName=docker.io/binwiederhier/ntfy
 NTFY_VERSION=v2.37.2
 # Create a new empty container image
